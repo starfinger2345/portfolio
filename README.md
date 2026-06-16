@@ -1,4 +1,4 @@
-# 📜 김동우 포트폴리오
+# 📜 백승재 포트폴리오
 
 > 백승재(Seungjae Baek) - starfinger2345 포트폴리오
 
