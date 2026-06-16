@@ -63,7 +63,7 @@
 > - Language : C++
 > - Skill : Dynamixel SDK, Dynamixel Wizard 2.0, Arduino IDE
 >
-> [프로젝트 상세 설명](https://github.com/starfinger2345/MiniTank)
+> [프로젝트 상세 (작성중)](https://github.com/starfinger2345/MiniTank)
 
 <br />
 
@@ -76,7 +76,7 @@
 > - Language : C, C++, Python 
 > - Skill : Dynamixel SDK, Dynamixel Wizard 2.0, Arduino IDE
 >
-> [프로젝트 상세 설명](https://github.com/starfinger2345/anyway_save)
+> [프로젝트 상세 (작성중)](https://github.com/starfinger2345/anyway_save)
 
 <br />
 
